@@ -1,3 +1,3 @@
-output hello1{
+output hello1 {
 value = "hello 123"
 }
